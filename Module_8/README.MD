@@ -2,7 +2,7 @@
 
 **Name:** Ajay Kanaparthy
 **Target Gene:** EPCAM
-**Disease:** Breast Cancer
+**Disease worked on:** Breast Cancer
 
 This assignment analyzes EPCAM expression using single-cell
 RNA sequencing and spatial transcriptomics.
