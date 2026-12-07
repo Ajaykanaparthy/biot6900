@@ -231,4 +231,45 @@ The [portfolio evidence folder](portfolio_deliverable_1/) combines the audits an
 
 **Limitations:** Only five benign/likely benign variants and no pathogenic/likely pathogenic variants were available for calibration. The evidence was insufficient to reclassify VUS.
 
-**Issues:** AlphaGenome Atlas was skipped because an API key was not configured. No Atlas results were claimed.
+**Issues:** AlphaGenome Atlas was skipped because an API key was not configured. No Atlas results were claimed. 
+
+## Module 11 – Multimodal Data Integration for Precision Medicine
+
+### Objective
+Predict five-year breast cancer survival by integrating gene expression, pathology imaging, and clinical data using three multimodal fusion strategies.
+
+### Computational Workflow
+- Matched three modalities using patient identifiers.
+- Identified 616 complete cases from 950 simulated patients.
+- Performed training-only standardization and PCA.
+- Compared three single-modality models and three fusion strategies.
+- Evaluated performance across PAM50 subtypes.
+- Assessed model robustness when imaging data were unavailable.
+
+### Key Results
+
+| Prediction Strategy | Test AUC |
+|---|---:|
+| Genomics Only | 0.6673 |
+| Imaging Only | 0.5991 |
+| Clinical Only | 0.5595 |
+| Late Fusion | 0.7000 |
+| Early Fusion | 0.8426 |
+| Joint Fusion | 0.8466 |
+
+### Key Findings
+- Joint fusion achieved the highest overall AUC of 0.8466.
+- All three fusion strategies outperformed individual modalities.
+- Luminal A was the weakest subgroup for joint fusion.
+- Late fusion experienced a smaller performance reduction when imaging was unavailable, while early fusion retained a higher absolute AUC.
+
+### Tools and Methods
+Python, NumPy, Pandas, Scikit-learn, Matplotlib, PCA, multilayer perceptron, multimodal fusion, and ROC-AUC evaluation.
+
+### Data Source and Limitations
+The instructor-provided synthetic stand-in cohort was used as explicitly approved for this assignment. The results demonstrate multimodal integration methods and are not clinically validated findings from actual TCGA-BRCA patients.
+
+### Deliverables
+- [Completed Computational Notebook](module11_assignment.ipynb)
+- Multimodal Data Integration for Precision Medicine- Analysis
+
