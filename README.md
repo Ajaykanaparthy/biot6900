@@ -329,8 +329,6 @@ ClinicalTrials.gov retrieval was capped at 600 records.
 
 - Completed Jupyter notebook
 - Four-page clinical trial design report
-- Patient cohort CSV
-- ClinicalTrials.gov cache CSV
 - README.md
 
 
